@@ -10,3 +10,5 @@ Use Cases :
  - water running down the street 
  - food establishment serving water without asking 
 
+##References
+[Google Maps Demo Project](https://github.com/codepath/android-google-maps-demo)
